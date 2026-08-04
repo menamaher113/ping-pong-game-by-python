@@ -221,3 +221,4 @@ while True:
     if (ball.xcor() <-360 and ball.xcor() >-370) and (ball.ycor() < player1.ycor() + 40 and ball.ycor() > player1.ycor() -40) :
         ball.setx(-360)
         ball.dx *= -1
+xxxxxxxxxxxxxxx
